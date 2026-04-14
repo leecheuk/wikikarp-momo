@@ -1,0 +1,520 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "title": "Momo Viral Knowledge Graph",
+    "description": "Interconnected knowledge base of going viral on X, product launches, and growth strategies",
+    "created_at": "2026-04-13T00:00:00.000000"
+  },
+  "nodes": [
+    {
+      "id": "concepts_viral-hooks",
+      "label": "Viral Hooks",
+      "type": "concept",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "viral-growth",
+        "x-platform",
+        "attention",
+        "demo-video"
+      ],
+      "source_file": "wiki/concepts/viral-hooks.md"
+    },
+    {
+      "id": "concepts_demo-video-structure",
+      "label": "Demo Video Structure",
+      "type": "concept",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "demo-video",
+        "product-launch",
+        "storytelling",
+        "viral-growth"
+      ],
+      "source_file": "wiki/concepts/demo-video-structure.md"
+    },
+    {
+      "id": "concepts_content-warming",
+      "label": "Content Warming",
+      "type": "concept",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "growth-strategy",
+        "audience-building",
+        "x-platform"
+      ],
+      "source_file": "wiki/concepts/content-warming.md"
+    },
+    {
+      "id": "concepts_storytelling-for-launches",
+      "label": "Storytelling for Launches",
+      "type": "concept",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "product-launch",
+        "demo-video",
+        "narrative",
+        "audience-engagement"
+      ],
+      "source_file": "wiki/concepts/storytelling-for-launches.md"
+    },
+    {
+      "id": "concepts_audience-targeting",
+      "label": "Audience Targeting",
+      "type": "concept",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "icp",
+        "go-to-market",
+        "content-strategy",
+        "platform-fit"
+      ],
+      "source_file": "wiki/concepts/audience-targeting.md"
+    },
+    {
+      "id": "concepts_multi-channel-strategy",
+      "label": "Multi-Channel Strategy",
+      "type": "concept",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "growth-strategy",
+        "distribution",
+        "audience-building"
+      ],
+      "source_file": "wiki/concepts/multi-channel-strategy.md"
+    },
+    {
+      "id": "concepts_viral-templates",
+      "label": "Viral Templates",
+      "type": "concept",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "x-platform",
+        "content-strategy",
+        "viral-growth",
+        "templates"
+      ],
+      "source_file": "wiki/concepts/viral-templates.md"
+    },
+    {
+      "id": "entities_Momo",
+      "label": "Momo",
+      "type": "entity",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "product",
+        "ai",
+        "crm",
+        "customer-support"
+      ],
+      "source_file": "wiki/entities/Momo.md"
+    },
+    {
+      "id": "entities_x-platform",
+      "label": "X Platform",
+      "type": "entity",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "platform",
+        "social-media",
+        "distribution",
+        "algorithm"
+      ],
+      "source_file": "wiki/entities/x-platform.md"
+    },
+    {
+      "id": "entities_founder-inc",
+      "label": "Founders Inc",
+      "type": "entity",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "community",
+        "education",
+        "founders",
+        "product-launch"
+      ],
+      "source_file": "wiki/entities/founder-inc.md"
+    },
+    {
+      "id": "entities_umo",
+      "label": "Umo",
+      "type": "entity",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "product",
+        "event-management",
+        "ai-native",
+        "b2b"
+      ],
+      "source_file": "wiki/entities/umo.md"
+    },
+    {
+      "id": "analyses_launch-strategy-comparison",
+      "label": "Launch Strategy Evolution",
+      "type": "analysis",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "strategy",
+        "evolution",
+        "growth-stages",
+        "startup-journey"
+      ],
+      "source_file": "wiki/analyses/launch-strategy-comparison.md"
+    },
+    {
+      "id": "analyses_content-platform-fit",
+      "label": "Content-Platform Fit",
+      "type": "analysis",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "platform-strategy",
+        "content-distribution",
+        "audience-psychology"
+      ],
+      "source_file": "wiki/analyses/content-platform-fit.md"
+    },
+    {
+      "id": "analyses_viral-mechanics",
+      "label": "Viral Mechanics",
+      "type": "analysis",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "algorithm",
+        "viral-growth",
+        "engagement",
+        "network-effects"
+      ],
+      "source_file": "wiki/analyses/viral-mechanics.md"
+    },
+    {
+      "id": "research_growth-timeline",
+      "label": "Growth Timeline",
+      "type": "research",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "timeline",
+        "growth-stages",
+        "expectations"
+      ],
+      "source_file": "wiki/research/growth-timeline.md"
+    },
+    {
+      "id": "research_algorithm-factors",
+      "label": "Algorithm Factors",
+      "type": "research",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "algorithm",
+        "x-platform",
+        "virality-factors"
+      ],
+      "source_file": "wiki/research/algorithm-factors.md"
+    },
+    {
+      "id": "summaries_momo-viral-overview",
+      "label": "Momo Viral Overview",
+      "type": "summary",
+      "created_at": "2026-04-13",
+      "last_updated": "2026-04-13",
+      "source_count": 1,
+      "tags": [
+        "viral-growth",
+        "product-launch",
+        "x-platform",
+        "momo",
+        "demo-video"
+      ],
+      "source_file": "wiki/summaries/momo-viral-overview.md"
+    }
+  ],
+  "links": [
+    {
+      "source": "concepts_viral-hooks",
+      "target": "concepts_demo-video-structure",
+      "relation": "part_of",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/viral-hooks.md"
+    },
+    {
+      "source": "concepts_viral-hooks",
+      "target": "concepts_storytelling-for-launches",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/viral-hooks.md"
+    },
+    {
+      "source": "concepts_demo-video-structure",
+      "target": "concepts_viral-hooks",
+      "relation": "part_of",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/demo-video-structure.md"
+    },
+    {
+      "source": "concepts_demo-video-structure",
+      "target": "concepts_storytelling-for-launches",
+      "relation": "part_of",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/demo-video-structure.md"
+    },
+    {
+      "source": "concepts_content-warming",
+      "target": "concepts_audience-targeting",
+      "relation": "expands_on",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/content-warming.md"
+    },
+    {
+      "source": "concepts_content-warming",
+      "target": "concepts_multi-channel-strategy",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/content-warming.md"
+    },
+    {
+      "source": "concepts_storytelling-for-launches",
+      "target": "concepts_demo-video-structure",
+      "relation": "part_of",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/storytelling-for-launches.md"
+    },
+    {
+      "source": "concepts_storytelling-for-launches",
+      "target": "concepts_audience-targeting",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/storytelling-for-launches.md"
+    },
+    {
+      "source": "concepts_audience-targeting",
+      "target": "concepts_multi-channel-strategy",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/audience-targeting.md"
+    },
+    {
+      "source": "concepts_audience-targeting",
+      "target": "concepts_content-warming",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/audience-targeting.md"
+    },
+    {
+      "source": "concepts_multi-channel-strategy",
+      "target": "concepts_audience-targeting",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/multi-channel-strategy.md"
+    },
+    {
+      "source": "concepts_multi-channel-strategy",
+      "target": "concepts_content-warming",
+      "relation": "part_of",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/multi-channel-strategy.md"
+    },
+    {
+      "source": "concepts_viral-templates",
+      "target": "concepts_demo-video-structure",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/viral-templates.md"
+    },
+    {
+      "source": "concepts_viral-templates",
+      "target": "concepts_content-warming",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/viral-templates.md"
+    },
+    {
+      "source": "entities_Momo",
+      "target": "summaries_momo-viral-overview",
+      "relation": "exemplifies",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/Momo.md"
+    },
+    {
+      "source": "entities_x-platform",
+      "target": "concepts_content-warming",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/x-platform.md"
+    },
+    {
+      "source": "entities_x-platform",
+      "target": "concepts_audience-targeting",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/x-platform.md"
+    },
+    {
+      "source": "entities_founder-inc",
+      "target": "concepts_demo-video-structure",
+      "relation": "influenced_by",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/founder-inc.md"
+    },
+    {
+      "source": "entities_umo",
+      "target": "concepts_audience-targeting",
+      "relation": "exemplifies",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/umo.md"
+    },
+    {
+      "source": "analyses_launch-strategy-comparison",
+      "target": "entities_Momo",
+      "relation": "exemplifies",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/analyses/launch-strategy-comparison.md"
+    },
+    {
+      "source": "analyses_launch-strategy-comparison",
+      "target": "concepts_audience-targeting",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/analyses/launch-strategy-comparison.md"
+    },
+    {
+      "source": "analyses_content-platform-fit",
+      "target": "concepts_audience-targeting",
+      "relation": "expands_on",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/analyses/content-platform-fit.md"
+    },
+    {
+      "source": "analyses_content-platform-fit",
+      "target": "concepts_multi-channel-strategy",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/analyses/content-platform-fit.md"
+    },
+    {
+      "source": "analyses_viral-mechanics",
+      "target": "concepts_viral-hooks",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/analyses/viral-mechanics.md"
+    },
+    {
+      "source": "analyses_viral-mechanics",
+      "target": "entities_x-platform",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/analyses/viral-mechanics.md"
+    },
+    {
+      "source": "research_growth-timeline",
+      "target": "concepts_content-warming",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/research/growth-timeline.md"
+    },
+    {
+      "source": "research_growth-timeline",
+      "target": "entities_Momo",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/research/growth-timeline.md"
+    },
+    {
+      "source": "research_algorithm-factors",
+      "target": "analyses_viral-mechanics",
+      "relation": "expands_on",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/research/algorithm-factors.md"
+    },
+    {
+      "source": "research_algorithm-factors",
+      "target": "entities_x-platform",
+      "relation": "relates_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/research/algorithm-factors.md"
+    },
+    {
+      "source": "summaries_momo-viral-overview",
+      "target": "concepts_viral-hooks",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/summaries/momo-viral-overview.md"
+    },
+    {
+      "source": "summaries_momo-viral-overview",
+      "target": "concepts_demo-video-structure",
+      "relation": "expands_on",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/summaries/momo-viral-overview.md"
+    },
+    {
+      "source": "summaries_momo-viral-overview",
+      "target": "concepts_content-warming",
+      "relation": "expands_on",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/summaries/momo-viral-overview.md"
+    }
+  ]
+}
