@@ -133,7 +133,7 @@ momo-viral/
 ## Following the LLM Knowledge Base Pattern
 
 This wiki follows
-[Andrej Karpathy's LLM Knowledge Base](https://github.com/karpathy/LLM101n-ja)
+[Andrej Karpathy's LLM Knowledge Base](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f#file-llm-wiki-md)
 pattern:
 
 - **raw/** — Immutable source documents (never edited by LLM)
